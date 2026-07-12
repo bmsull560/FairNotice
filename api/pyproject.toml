@@ -1,0 +1,16 @@
+[project]
+name = "fairnotice-api"
+version = "0.1.0"
+description = "Open Legal-Answer API for FairNotice."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.100",
+    "uvicorn[standard]>=0.23",
+    "bcrypt>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.25",
+    "pytest>=8.0",
+]

@@ -1,0 +1,13 @@
+[project]
+name = "fairnotice-rule-engine"
+version = "0.1.0"
+description = "Deterministic rule engine and receipt model for the FairNotice pilot."
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]

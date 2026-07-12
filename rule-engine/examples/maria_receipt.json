@@ -1,0 +1,166 @@
+{
+  "receipt_id": "fnr-2026-66c1649e",
+  "version": "1.0.0",
+  "generated_at": "2026-07-10T11:11:12.695044Z",
+  "legal_version": {
+    "statutes": "usc-2026-07-01",
+    "regulations": "cfr-2026-07-01",
+    "guidance": "agency-guidance-2026-07-01",
+    "decisions": "court-feed-2026-07-01"
+  },
+  "life_event": "involuntary_job_loss",
+  "jurisdiction": "OH",
+  "facts_assumed": {
+    "jurisdiction": "OH",
+    "life_event": "involuntary_job_loss",
+    "separation_date": "2026-06-15",
+    "employer_size": 450,
+    "separation_type": "involuntary",
+    "household_size": 3,
+    "monthly_income": 0.0,
+    "current_health_coverage": true,
+    "has_401k": true,
+    "language_preference": "es",
+    "domestic_violence_flag": false,
+    "disability_flag": false
+  },
+  "elements": {
+    "answer": "**COBRA Continuation Coverage**: Usted debe elegir la cobertura COBRA dentro de 60 días de recibir el aviso de elección de su empleador.\n\n**SNAP Food Assistance**: Parece elegible para beneficios de SNAP según los ingresos de su hogar. Solicite con prontitud para comenzar a recibir beneficios.\n\n**Unemployment Insurance**: Debe solicitar los beneficios de seguro de desempleo lo antes posible después de que termine su empleo.",
+    "next_actions": [
+      {
+        "description": "Confirme que su empleador tiene su dirección actual.",
+        "deadline": null,
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Esté atento al aviso de elección de COBRA (llega dentro de los 14 días siguientes a la notificación del administrador del plan).",
+        "deadline": null,
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Elija COBRA dentro de los 60 días posteriores a la fecha del aviso.",
+        "deadline": "2026-08-14T00:00:00",
+        "where": "COBRA election notice from employer/plan administrator",
+        "resource_url": null
+      },
+      {
+        "description": "Pague la prima inicial dentro de los 45 días posteriores a elegir COBRA.",
+        "deadline": "2026-09-28T00:00:00",
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Solicite SNAP a través del portal de beneficios de su estado.",
+        "deadline": "2026-07-15T00:00:00",
+        "where": "Ohio Benefits Portal or county Job and Family Services office",
+        "resource_url": null
+      },
+      {
+        "description": "Complete una entrevista de elegibilidad de SNAP cuando lo contacten.",
+        "deadline": null,
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Envíe los documentos de verificación de ingresos e identidad solicitados dentro de los 30 días.",
+        "deadline": "2026-07-15T00:00:00",
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Presente su solicitud inicial de desempleo ante la agencia estatal de mano de obra.",
+        "deadline": "2026-06-22T00:00:00",
+        "where": "Ohio Department of Job and Family Services (ODJFS)",
+        "resource_url": null
+      },
+      {
+        "description": "Continúe presentando solicitudes semanales mientras esté desempleado y elegible.",
+        "deadline": null,
+        "where": null,
+        "resource_url": null
+      },
+      {
+        "description": "Documente sus actividades de búsqueda de trabajo según lo requieren las reglas estatales.",
+        "deadline": null,
+        "where": null,
+        "resource_url": null
+      }
+    ],
+    "consequences": [
+      {
+        "description": "Si pierde la fecha límite de elección de COBRA, perderá permanentemente la cobertura de continuación para este evento calificante. Aún puede ser elegible para la cobertura del mercado de ACA o Medicaid.",
+        "severity": "critical"
+      },
+      {
+        "description": "Si retrasa la solicitud, puede perder beneficios por el período anterior a la fecha de su solicitud.",
+        "severity": "warning"
+      },
+      {
+        "description": "Esperar para solicitar puede reducir o retrasar sus pagos de beneficios.",
+        "severity": "warning"
+      }
+    ],
+    "sources": [
+      {
+        "citation": "29 U.S.C. § 1162",
+        "url": null,
+        "description": "Continuation coverage requirements."
+      },
+      {
+        "citation": "26 C.F.R. § 54.4980B-6",
+        "url": null,
+        "description": "COBRA election procedures."
+      },
+      {
+        "citation": "Ohio Rev. Code § 3923.38",
+        "url": null,
+        "description": "Ohio mini-COBRA for employers under 20 employees."
+      },
+      {
+        "citation": "7 U.S.C. § 2014",
+        "url": null,
+        "description": "Federal SNAP eligibility definitions."
+      },
+      {
+        "citation": "Ohio Admin. Code 5101:4-1-03",
+        "url": null,
+        "description": "Ohio SNAP application process."
+      },
+      {
+        "citation": "Ohio Rev. Code § 4141.28",
+        "url": null,
+        "description": "Ohio unemployment compensation filing requirements."
+      },
+      {
+        "citation": "Ohio Admin. Code 4141-35-01",
+        "url": null,
+        "description": "Weekly claims and work-search requirements."
+      }
+    ],
+    "authority_status": "agency_guidance",
+    "reliance_status": {
+      "protected": false,
+      "remedies": [
+        "penalty_protection",
+        "correction_period_30d"
+      ],
+      "conditions": [
+        "good_faith_disclosure",
+        "material_error"
+      ],
+      "explanation": "This answer includes conclusions that are guidance or predictions. Only the binding-law portions carry reliance protection."
+    },
+    "human_escalation": {
+      "available": true,
+      "route": "live_chat"
+    },
+    "challenge_route": {
+      "method": "online_form",
+      "deadline": "30_days"
+    },
+    "expiration": "2027-01-06T11:11:12.695044Z",
+    "change_notification": true
+  }
+}
